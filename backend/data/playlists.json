@@ -1,0 +1,22 @@
+{
+  "liked": {
+    "id": "liked",
+    "name": "Me gusta",
+    "description": "Tus canciones favoritas",
+    "songs": [
+      "584757a8-8064-409e-b2eb-0941160158c5"
+    ],
+    "created_at": "2026-03-29T17:17:22.554156",
+    "is_default": true
+  },
+  "5b2183af-91b2-4fdc-9247-dbb7f1b85c3c": {
+    "id": "5b2183af-91b2-4fdc-9247-dbb7f1b85c3c",
+    "name": "no se ",
+    "description": "nose",
+    "songs": [
+      "584757a8-8064-409e-b2eb-0941160158c5"
+    ],
+    "created_at": "2026-03-29T17:21:22.825246",
+    "is_default": false
+  }
+}
